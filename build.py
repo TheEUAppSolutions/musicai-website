@@ -44,7 +44,8 @@ UNLISTED = {"404.html", "stemsplit/index.html", "stemsplit/redeem/index.html",
             "oilwellnavigator/index.html",
             "oilwellnavigator/privacy/index.html", "oilwellnavigator/terms/index.html",
             "clothingdesigner/privacy/index.html", "clothingdesigner/terms/index.html",
-            "glassway/index.html", "glassway/privacy/index.html", "glassway/terms/index.html"}
+            "glassway/index.html", "glassway/privacy/index.html", "glassway/terms/index.html",
+            "bayquote/index.html", "bayquote/privacy/index.html", "bayquote/terms/index.html"}
 
 assets = sorted((ROOT / "assets").glob("[cj]s*/*"))
 version = hashlib.sha1(b"".join(p.read_bytes() for p in assets)).hexdigest()[:8]
