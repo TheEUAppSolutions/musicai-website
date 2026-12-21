@@ -44,6 +44,7 @@ UNLISTED = {"404.html", "stemsplit/index.html", "stemsplit/redeem/index.html",
             "oilwellnavigator/index.html",
             "oilwellnavigator/privacy/index.html", "oilwellnavigator/terms/index.html",
             "clothingdesigner/privacy/index.html", "clothingdesigner/terms/index.html",
+            "trilobite/index.html", "trilobite/privacy/index.html", "trilobite/terms/index.html",
             "glassway/index.html", "glassway/privacy/index.html", "glassway/terms/index.html",
             "bayquote/index.html", "bayquote/privacy/index.html", "bayquote/terms/index.html",
             "steadybid/index.html", "steadybid/privacy/index.html", "steadybid/terms/index.html"}
