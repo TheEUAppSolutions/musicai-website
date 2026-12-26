@@ -24,7 +24,8 @@ python3 build.py                        # renders src/pages → repo root
 python3 -m http.server 4175             # http://localhost:4175
 ```
 
-Commit the generated root files; Pages serves `main` as is. `build.py` also writes
+Commit the generated root files; Pages serves `main` as is. Never edit a root file by hand: the next build puts the
+old text back. Right after a checkout, `python3 build.py && git status` must show no changes. `build.py` also writes
 `sitemap.xml`, and routes every App Store link through `{{appstore:<ct>}}` so they
 carry campaign tokens once `APPSTORE_PT` is set.
 

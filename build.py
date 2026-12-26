@@ -38,6 +38,8 @@ APPSTORE_PT = "127629796"
 UNLISTED = {"404.html", "stemsplit/index.html", "stemsplit/redeem/index.html",
             "backseattv/privacy/index.html", "backseattv/terms/index.html",
             "cutiemaps/privacy/index.html", "cutiemaps/terms/index.html",
+            "framecast/privacy/index.html", "framecast/setup/index.html", "framecast/terms/index.html",
+            "seatguru/flight/index.html",
             "seatguru/privacy/index.html", "seatguru/terms/index.html",
             "glutenfree/privacy/index.html", "glutenfree/terms/index.html",
             "ansitz/privacy/index.html", "ansitz/terms/index.html",
