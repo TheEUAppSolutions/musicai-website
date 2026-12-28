@@ -51,6 +51,7 @@ UNLISTED = {"404.html", "stemsplit/index.html", "stemsplit/redeem/index.html",
             "bayquote/index.html", "bayquote/privacy/index.html", "bayquote/terms/index.html",
             "steadybid/index.html", "steadybid/privacy/index.html", "steadybid/terms/index.html",
             "arbrawl/index.html", "arbrawl/privacy/index.html", "arbrawl/terms/index.html",
+             "sofaslam/index.html", "sofaslam/privacy/index.html", "sofaslam/terms/index.html",
             "sparkfile/index.html", "sparkfile/privacy/index.html", "sparkfile/terms/index.html",
             "wreckping/index.html", "wreckping/privacy/index.html", "wreckping/terms/index.html"}
 
