@@ -53,6 +53,7 @@ UNLISTED = {"404.html", "stemsplit/index.html", "stemsplit/redeem/index.html",
             "arbrawl/index.html", "arbrawl/privacy/index.html", "arbrawl/terms/index.html",
              "sofaslam/index.html", "sofaslam/privacy/index.html", "sofaslam/terms/index.html",
             "sparkfile/index.html", "sparkfile/privacy/index.html", "sparkfile/terms/index.html",
+            "airstrings/index.html", "airstrings/privacy/index.html", "airstrings/terms/index.html",
             "wreckping/index.html", "wreckping/privacy/index.html", "wreckping/terms/index.html"}
 
 assets = sorted((ROOT / "assets").glob("[cj]s*/*"))
